@@ -8,7 +8,7 @@
 
 <img src="docs/images/wechat-group.png" alt="TSL VOICE 微信交流群二维码" width="300">
 
-二维码在 2026 年 12 月 28 日前有效。
+二维码在 2027 年 1 月 7 日前有效。
 
 ## 核心能力
 
