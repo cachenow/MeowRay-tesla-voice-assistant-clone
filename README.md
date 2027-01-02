@@ -1,3 +1,5 @@
+> 镜像自 [MeowRay/tesla-voice-assistant](https://github.com/MeowRay/tesla-voice-assistant)，原仓库更新由 GitHub Actions 自动同步。
+
 # Tesla Voice Assistant（自建特斯拉车载实时语音助手）
 
 面向 Tesla `2026.26+` 座舱 `car-assist`（QUIC ALPN `assistant-v1`）的自建双模式中文语音助手，支持直接接入车机原生语音流、蓝牙实车控车、Home Assistant 智能家居与实时联网搜索。
